@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main(){
+    int x, d0, d1;
+    printf("Enter four digit number");
+    scanf("%d",x);
+    d0 = x%10;
+    d1 = (x/10)%10;
+    if(d1==d0||d1!=d0)
+    printf("Success");
+    else
+    printf("Failure");
+}
